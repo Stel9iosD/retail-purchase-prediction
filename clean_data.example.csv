@@ -1,0 +1,6 @@
+customer_id,time_spent,pages_viewed,basket_value,device_type,customer_type,purchase
+1,23.097867,7,45.5,Mobile,Returning,0
+2,57.092144,3,0.0,Mobile,Returning,1
+3,44.187643,14,120.99,Mobile,Returning,0
+4,36.320851,10,0.0,Mobile,New,1
+5,10.205100,16,89.0,Desktop,Returning,1
